@@ -1,6 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
 body{
-    margin: 0;
-    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background: linear-gradient(to right,#f8fafc,#e2e8f0);
 }
 section{
     padding: 40px;
@@ -101,7 +110,7 @@ button:hover{
     border-radius: 10px;
     padding:20px;
     width: 300px;
-    box-shadow:0 2px 8pxx rgba(0,0,0,0.1);
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
 
 }
 .project-card:hover{

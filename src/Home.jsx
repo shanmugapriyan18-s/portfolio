@@ -1,5 +1,5 @@
 import profile from "./assets/profile.jpg";
-import resume from "./assets/resume.pdf";
+import resume from "./assets/resume.png";
 import { FaDownload, FaEnvelope } from "react-icons/fa";
 
 function Home() {
