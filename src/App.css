@@ -182,10 +182,6 @@ nav{
 body{
     background: linear-gradient(to right,#f8fafc,#e2e8f0);
 }
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
-body{
-    font-family: 'Poppins',sans-serif;
-}
 #home {
   min-height: 100vh;
   display: flex;
